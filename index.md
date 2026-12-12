@@ -4,7 +4,7 @@ title: "Welcome to Crab School"
 ---
 
 
-# 🦀 Crab School
+# <a href="https://www.youtube.com/watch?v=-50NdPawLVY" aria-label="Watch a Crab School surprise on YouTube" style="color: inherit; text-decoration: none;">🦀</a> Crab School
 
 **Crab School** is a community for collaborative learning and open-source excellence.
 
@@ -27,5 +27,7 @@ TDD/BDD for Rust for developers coming from other languages like Ruby.
 - 📄 [Privacy Policy](/privacy-policy/)
 
 ---
+
+<a href="https://www.youtube.com/watch?v=-50NdPawLVY" aria-label="A little surprise on YouTube">A little surprise 🦀</a>
 
 *This site is powered by [GitHub Pages](https://pages.github.com/) and the [minima](https://github.com/jekyll/minima) theme.*
